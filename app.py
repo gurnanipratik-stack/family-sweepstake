@@ -4,7 +4,7 @@ import requests
 
 st.set_page_config(page_title="World Cup Sweepstake", layout="wide")
 
-API_KEY = st.secrets.get("FOOTBALL_DATA_API_KEY", "f5600b614fce4569808171fb1839e172")
+API_KEY = st.secrets.get("FOOTBALL_DATA_API_KEY", "")
 
 ALLOCATIONS = [
     ("Rajendra", "Qatar"), ("Rajendra", "Paraguay"), ("Rajendra", "Tunisia"), ("Rajendra", "South Korea"), ("Rajendra", "Algeria"),
